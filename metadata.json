@@ -1,0 +1,6 @@
+{
+  "name": "Ahmed & Rowida Wedding Invitation",
+  "description": "A classic, elegant, luxury single-page wedding invitation for Ahmed & Rowida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
